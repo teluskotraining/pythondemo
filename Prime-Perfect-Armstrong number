@@ -1,0 +1,46 @@
+def prime(n):
+    for i in range(2, n-1, 1):
+        if n % i == 0:
+            break
+    if n == i+2:
+        print(n, "Is a prime number")
+    else:
+        print(n, "Is not a prime number")
+
+
+def arm(n):
+    i=0
+    temp = n
+    sum = 0
+    power=n
+    while power!=0:
+        power=int(power/10)
+        i+=1
+    while n != 0:
+        r = n % 10
+        c = r**i
+        sum = sum+c
+        n = int(n/10)
+
+    if sum == temp:
+        print(temp, "Is an armstrong number")
+    else:
+        print(temp, "Is not an armstrong number")
+
+
+def per(n):
+    sum = 0
+
+    for i in range(1, n-1, 1):
+        if n % i == 0:
+            sum = sum+i
+    if sum == n:
+        print(n, "Is a perfect number")
+    else:
+        print(n, "is not a perfect number")
+
+
+n = int(input("Enter the value "))
+prime(n)
+arm(n)
+per(n)
