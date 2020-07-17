@@ -1,6 +1,6 @@
 print("Hello")
-print("Bye")
-print("Testing")
+print("Welcome to telusko training by Navin Reddy")
+print("Python")
 print("Done")
 
-print("Some changes from telusko")
+print("ba-byeeee")
